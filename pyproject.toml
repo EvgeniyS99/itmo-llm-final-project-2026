@@ -8,7 +8,7 @@ dependencies = [
     "fastapi",
     "langchain-core",
     "langgraph",
-    "pydantic>=2",
+    "pydantic",
     "uvicorn",
 ]
 
