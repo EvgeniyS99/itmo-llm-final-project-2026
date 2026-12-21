@@ -77,6 +77,7 @@ class AnswerEvaluator(BaseEvaluator):
         Для текстовых ответов разработайте промпт LLM-as-Judge и используйте
         judge_model.with_structured_output(CorrectnessEvaluationResult).
         Для смешанных ответов проверьте числовую и текстовую составляющие.
+        Для out_of_scope оцените корректность отказа при отсутствии данных.
         Неуспешные запросы учитывайте при расчёте итоговой метрики.
         """
         raise NotImplementedError

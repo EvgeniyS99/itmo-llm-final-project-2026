@@ -14,13 +14,13 @@ class Evidence(BaseModel):
 
 
 class EvaluationCase(BaseModel):
-    """Схема одного кейса benchmark из файла ulta_financebench_60.jsonl."""
+    """Схема одного кейса benchmark из файла ulta_financebench_63.jsonl."""
 
     id: str
     question: str
     answer: str
     category: Literal[
-        "text_retrieval", "table_retrieval", "numerical_reasoning", "multi_document"
+        "text_retrieval", "table_retrieval", "numerical_reasoning", "multi_document", "out_of_scope"
     ]
     source: str
     evidence: list[Evidence]

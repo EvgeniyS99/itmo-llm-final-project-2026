@@ -5,7 +5,7 @@ from .schemas import EvaluationCase
 
 
 class EvaluationPipeline:
-    """Запуск одного режима evaluation на всём benchmark."""
+    """Запуск одного режима evaluation на соответствующей части benchmark."""
 
     def __init__(self, evaluator: BaseEvaluator):
         self.evaluator = evaluator
@@ -21,7 +21,7 @@ class EvaluationPipeline:
     def evaluate_dataset(self, cases: Iterable[EvaluationCase]) -> dict:
         """Оценить все кейсы и сформировать отчёт с агрегированными метриками.
 
-        Сохраните неуспешные запросы и ошибки, чтобы охватить все 60 вопросов.
+        Сохраните неуспешные запросы и ошибки, чтобы охватить все вопросы соответствующего режима (60 для retrieval, 63 для end-to-end).
         """
         raise NotImplementedError
 
@@ -36,7 +36,7 @@ class EvaluationPipeline:
 # 1. Retrieval evaluation: retriever — объект Retriever с готовым индексом.
 # retrieval_evaluator = RetrievalEvaluator(retriever=retriever, k_values=[5, 10])
 # retrieval_pipeline = EvaluationPipeline(evaluator=retrieval_evaluator)
-# retrieval_report = retrieval_pipeline.evaluate_dataset(cases)
+# retrieval_report = retrieval_pipeline.evaluate_dataset([case for case in cases if case.evidence_groups])
 #
 # 2. End-to-end evaluation: agent — FinancialGraph, отвечающий на вопросы.
 # judge_model — LLM-клиент для проверки ответов; можно использовать ту же модель.
