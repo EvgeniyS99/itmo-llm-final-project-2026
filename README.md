@@ -1,0 +1,20 @@
+# Financial Research Agent
+
+## Структура
+
+- `finance_agent/core/` — LangGraph, состояние, инструменты и промпты.
+- `finance_agent/rag/` — embeddings, ingestion и retrieval.
+- `finance_agent/evaluation/` — загрузка benchmark и оценка retrieval и ответов агента.
+- `finance_agent/app/` — FastAPI и браузерный чат через HTTP API.
+- `data/` — пять PDF Ulta Beauty и каталог документов `documents.json`.
+- `data/benchmark/ulta_financebench_60.jsonl` — набор из 60 вопросов для evaluation.
+- `tests/`, `report/` — тесты и артефакты сдачи.
+
+## Работа над заданием
+
+Создайте свою ветку и выполните все задания в соответствии с [ASSIGNMENT.md](ASSIGNMENT.md).
+
+## Запуск и демонстрация
+
+- TODO: Добавьте инструкцию по запуску приложения через Docker и запуску evaluation.
+- TODO: Приложите демонстрацию работающего приложения.

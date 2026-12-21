@@ -1,0 +1,20 @@
+[project]
+name = "finance-agent"
+version = "0.1.0"
+description = "Financial Research Agent — LLM Engineering assignment"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "langchain-core",
+    "langgraph",
+    "pydantic>=2",
+    "uvicorn",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["finance_agent*"]

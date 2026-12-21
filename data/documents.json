@@ -1,0 +1,47 @@
+[
+  {
+    "doc_id": "ULTA_2023_Q1",
+    "title": "Ulta Beauty — Q1 2023 Form 10-Q",
+    "fiscal_year": 2023,
+    "quarter": 1,
+    "page_count": 42,
+    "path": "ULTA_2023_Q1.pdf",
+    "url": "https://www.ulta.com/investor/sec-filings/quarterly-reports/content/0001558370-23-010464/0001558370-23-010464.pdf"
+  },
+  {
+    "doc_id": "ULTA_2023_Q2",
+    "title": "Ulta Beauty — Q2 2023 Form 10-Q",
+    "fiscal_year": 2023,
+    "quarter": 2,
+    "page_count": 29,
+    "path": "ULTA_2023_Q2.pdf",
+    "url": "https://www.ulta.com/investor/sec-filings/quarterly-reports/content/0001558370-23-015253/0001558370-23-015253.pdf"
+  },
+  {
+    "doc_id": "ULTA_2023_Q3",
+    "title": "Ulta Beauty — Q3 2023 Form 10-Q",
+    "fiscal_year": 2023,
+    "quarter": 3,
+    "page_count": 30,
+    "path": "ULTA_2023_Q3.pdf",
+    "url": "https://www.ulta.com/investor/sec-filings/all-sec-filings/content/0001558370-23-019393/0001558370-23-019393.pdf"
+  },
+  {
+    "doc_id": "ULTA_2024_Q1",
+    "title": "Ulta Beauty — Q1 2024 Form 10-Q",
+    "fiscal_year": 2024,
+    "quarter": 1,
+    "page_count": 28,
+    "path": "ULTA_2024_Q1.pdf",
+    "url": "https://www.ulta.com/investor/sec-filings/all-sec-filings/content/0001558370-24-008777/0001558370-24-008777.pdf"
+  },
+  {
+    "doc_id": "ULTA_2024_Q2",
+    "title": "Ulta Beauty — Q2 2024 Form 10-Q",
+    "fiscal_year": 2024,
+    "quarter": 2,
+    "page_count": 30,
+    "path": "ULTA_2024_Q2.pdf",
+    "url": "https://www.ulta.com/investor/sec-filings/quarterly-reports/content/0001558370-24-012542/0001558370-24-012542.pdf"
+  }
+]
