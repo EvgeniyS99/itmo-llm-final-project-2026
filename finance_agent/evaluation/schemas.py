@@ -14,7 +14,11 @@ class Evidence(BaseModel):
 
 
 class EvaluationCase(BaseModel):
-    """Схема одного кейса benchmark из файла ulta_financebench_63.jsonl."""
+    """Схема одного кейса benchmark из файла ulta_financebench_63.jsonl.
+
+    В этом датасете answer_value задан для вопросов с одним числовым эталоном.
+    Для текстовых и комбинированных ответов используется поле answer.
+    """
 
     id: str
     question: str
@@ -58,7 +62,10 @@ class RetrievalEvaluationResult(BaseModel):
 
 
 class CorrectnessEvaluationResult(BaseModel):
-    """Схема structured output модели при оценке ответа через LLM-as-Judge."""
+    """Результат проверки правильности ответа агента.
+
+    При использовании LLM-as-Judge также служит схемой structured output модели.
+    """
 
     reason: str
     score: Literal[0.0, 0.5, 1.0]
